@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-09",
+    "id": "0692e5d95034",
+    "difficulty": "Medium",
+    "title": "Sum of the Parts",
+    "width": 4,
+    "height": 5
+  },
+  {
+    "date": "2026-12-08",
+    "id": "0ab42d6df036",
+    "difficulty": "Medium",
+    "title": "Somebody Has Miscounted",
+    "width": 4,
+    "height": 5
+  },
+  {
     "date": "2026-12-07",
     "id": "ff112d013ac8",
     "difficulty": "Medium",

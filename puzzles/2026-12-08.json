@@ -1,0 +1,1112 @@
+{
+  "formatVersion": 1,
+  "id": "0ab42d6df036",
+  "date": "2026-12-08",
+  "title": "Somebody Has Miscounted",
+  "difficulty": "Medium",
+  "width": 4,
+  "height": 5,
+  "initialReveals": [
+    18
+  ],
+  "source": "generated",
+  "people": [
+    {
+      "number": 9,
+      "colour": "blue",
+      "numberwang": true,
+      "clue": "The Numberwang cards #BETWEEN:pair(4,12) add to more than the Numberwang cards #BETWEEN:pair(12,13)",
+      "origHint": "more_sum_in_unit_than_unit(unit(between,pair(4,12)),unit(between,pair(12,13)),numberwang)",
+      "paths": [
+        [
+          3,
+          8,
+          12,
+          14,
+          18,
+          19
+        ],
+        [
+          1,
+          3,
+          8,
+          14,
+          18,
+          19
+        ]
+      ]
+    },
+    {
+      "number": 5,
+      "colour": "yellow",
+      "numberwang": false,
+      "clue": "The Numberwang cards #BETWEEN:pair(16,17) add to more than the Numberwang cards #BETWEEN:pair(5,17)",
+      "origHint": "more_sum_in_unit_than_unit(unit(between,pair(16,17)),unit(between,pair(5,17)),numberwang)",
+      "paths": [
+        [
+          11,
+          18
+        ]
+      ]
+    },
+    {
+      "number": 8,
+      "colour": "green",
+      "numberwang": true,
+      "clue": "Exactly one of the Numberwang cards among the #COLOURS:red is even",
+      "origHint": "n_traits_in_unit_are_even(unit(colour,red),numberwang,1)",
+      "paths": [
+        [
+          8,
+          11,
+          18
+        ],
+        [
+          1,
+          8
+        ]
+      ]
+    },
+    {
+      "number": 10,
+      "colour": "purple",
+      "numberwang": true,
+      "clue": "Exactly 1 of #COLOURN:orange has exactly 2 Numberwang neighbors",
+      "origHint": "only_one_person_in_unit_has_exactly_n_trait_neighbors(unit(colour,orange),numberwang,2)",
+      "paths": [
+        [
+          8,
+          10,
+          11,
+          12,
+          19
+        ],
+        [
+          1,
+          8,
+          10,
+          12,
+          18
+        ],
+        [
+          2,
+          10,
+          12,
+          18
+        ]
+      ]
+    },
+    {
+      "number": 20,
+      "colour": "orange",
+      "numberwang": false,
+      "clue": "Euclid proved there is no largest prime more than two thousand years ago.",
+      "origHint": null,
+      "paths": [
+        [
+          3,
+          8,
+          12,
+          14,
+          17,
+          18,
+          19
+        ],
+        [
+          1,
+          3,
+          8,
+          14,
+          17,
+          18,
+          19
+        ]
+      ]
+    },
+    {
+      "number": 15,
+      "colour": "green",
+      "numberwang": true,
+      "clue": "There are more Wangernumb #COLOURS:pink than Wangernumb #COLOURS:green",
+      "origHint": "more_traits_in_unit_than_unit(unit(colour,pink),unit(colour,green),not_numberwang)",
+      "paths": [
+        [
+          0,
+          8,
+          17,
+          18,
+          19
+        ]
+      ]
+    },
+    {
+      "number": 12,
+      "colour": "blue",
+      "numberwang": true,
+      "clue": "Two Numberwang cards neighboring #NAME:12 subtract to 14",
+      "origHint": "diff_of_two_traits_in_unit(unit(neighbor,12),numberwang,14)",
+      "paths": [
+        [
+          19
+        ]
+      ]
+    },
+    {
+      "number": 14,
+      "colour": "red",
+      "numberwang": true,
+      "clue": "Both Wangernumb cards #BETWEEN:pair(2,18) are in column #C:3",
+      "origHint": "both_traits_in_unit_are_in_unit(unit(between,pair(2,18)),unit(col,3),not_numberwang)",
+      "paths": [
+        [
+          2
+        ]
+      ]
+    },
+    {
+      "number": 3,
+      "colour": "yellow",
+      "numberwang": true,
+      "clue": "Only 1 of the 5 Numberwang cards neighboring #NAME:5 is #BETWEEN:pair(1,3)",
+      "origHint": "unit_shares_n_out_of_n_traits_with_unit(unit(neighbor,5),unit(between,pair(1,3)),numberwang,1,5)",
+      "paths": [
+        [
+          6
+        ]
+      ]
+    },
+    {
+      "number": 18,
+      "colour": "pink",
+      "numberwang": false,
+      "clue": "The Wangernumb cards among the #COLOURS:orange add to an even total",
+      "origHint": "sum_parity_in_unit(unit(colour,orange),not_numberwang,0)",
+      "paths": [
+        [
+          18
+        ]
+      ]
+    },
+    {
+      "number": 4,
+      "colour": "pink",
+      "numberwang": true,
+      "clue": "Only 1 of the 3 Wangernumb cards neighboring #NAME:14 is #BETWEEN:pair(12,15)",
+      "origHint": "unit_shares_n_out_of_n_traits_with_unit(unit(neighbor,14),unit(between,pair(12,15)),not_numberwang,1,3)",
+      "paths": [
+        [
+          17
+        ]
+      ]
+    },
+    {
+      "number": 7,
+      "colour": "green",
+      "numberwang": true,
+      "clue": "#NAME:9 is one of 3 Wangernumb cards in column #C:2",
+      "origHint": "is_one_of_n_traits_in_unit(unit(col,2),9,not_numberwang,3)",
+      "paths": [
+        [
+          16
+        ]
+      ]
+    },
+    {
+      "number": 19,
+      "colour": "teal",
+      "numberwang": true,
+      "clue": "There are as many Wangernumb #COLOURS:purple as there are Wangernumb #COLOURS:green",
+      "origHint": "equal_number_of_traits_in_units(unit(colour,purple),unit(colour,green),not_numberwang)",
+      "paths": [
+        [
+          8,
+          14,
+          16,
+          17,
+          18,
+          19
+        ],
+        [
+          1,
+          8,
+          14,
+          17,
+          18,
+          19
+        ]
+      ]
+    },
+    {
+      "number": 13,
+      "colour": "red",
+      "numberwang": false,
+      "clue": "Bananas are faintly radioactive, on account of the potassium in them.",
+      "origHint": null,
+      "paths": [
+        [
+          0,
+          8,
+          17,
+          19
+        ]
+      ]
+    },
+    {
+      "number": 2,
+      "colour": "teal",
+      "numberwang": false,
+      "clue": "Only one column has exactly 3 Numberwang cards",
+      "origHint": "only_one_unit_has_exactly_n_traits(col,numberwang,3)",
+      "paths": [
+        [
+          7,
+          8,
+          11,
+          17,
+          18,
+          19
+        ],
+        [
+          1,
+          7,
+          8,
+          17,
+          19
+        ],
+        [
+          2,
+          7,
+          17,
+          19
+        ]
+      ]
+    },
+    {
+      "number": 1,
+      "colour": "purple",
+      "numberwang": true,
+      "clue": "There are more trees on Earth than there are stars in the Milky Way.",
+      "origHint": null,
+      "paths": [
+        [
+          0,
+          8,
+          11,
+          12,
+          17,
+          18,
+          19
+        ],
+        [
+          0,
+          1,
+          8,
+          12,
+          17,
+          18,
+          19
+        ]
+      ]
+    },
+    {
+      "number": 17,
+      "colour": "orange",
+      "numberwang": true,
+      "clue": "Exactly 1 Numberwang card #BETWEEN:pair(11,19) is in row 3",
+      "origHint": "units_share_n_traits(unit(between,pair(11,19)),unit(row,3),numberwang,1)",
+      "paths": [
+        [
+          9
+        ]
+      ]
+    },
+    {
+      "number": 6,
+      "colour": "blue",
+      "numberwang": true,
+      "clue": "#NAME:15 and #NAME:7 have 2 Numberwang neighbors in common",
+      "origHint": "units_share_n_traits(unit(neighbor,15),unit(neighbor,7),numberwang,2)",
+      "paths": [
+        [
+          1,
+          18
+        ]
+      ]
+    },
+    {
+      "number": 16,
+      "colour": "orange",
+      "numberwang": false,
+      "clue": "#NAME:9 is one of 2 Wangernumb cards #BETWEEN:pair(5,17)",
+      "origHint": "is_one_of_n_traits_in_unit(unit(between,pair(5,17)),9,not_numberwang,2)",
+      "paths": []
+    },
+    {
+      "number": 11,
+      "colour": "purple",
+      "numberwang": true,
+      "clue": "2 of the Numberwang cards among the #COLOURS:blue are evenly divisible by 6",
+      "origHint": "n_traits_in_unit_are_divisible(unit(colour,blue),numberwang,6,2)",
+      "paths": [
+        [
+          10,
+          18
+        ]
+      ]
+    }
+  ],
+  "hints": [
+    {
+      "flipped": [
+        3,
+        8,
+        12,
+        14,
+        18,
+        19
+      ],
+      "clues": [
+        3,
+        8,
+        12,
+        18
+      ],
+      "reveals": [
+        0,
+        1,
+        2,
+        9,
+        11
+      ]
+    },
+    {
+      "flipped": [
+        1,
+        3,
+        8,
+        14,
+        18,
+        19
+      ],
+      "clues": [
+        1,
+        3,
+        8,
+        14,
+        18
+      ],
+      "reveals": [
+        0,
+        2,
+        9,
+        16,
+        17
+      ]
+    },
+    {
+      "flipped": [
+        11,
+        18
+      ],
+      "clues": [
+        11,
+        18
+      ],
+      "reveals": [
+        1,
+        9
+      ]
+    },
+    {
+      "flipped": [
+        8,
+        11,
+        18
+      ],
+      "clues": [
+        8,
+        11,
+        18
+      ],
+      "reveals": [
+        1,
+        2,
+        9
+      ]
+    },
+    {
+      "flipped": [
+        1,
+        8
+      ],
+      "clues": [
+        8
+      ],
+      "reveals": [
+        2
+      ]
+    },
+    {
+      "flipped": [
+        8,
+        10,
+        11,
+        12,
+        19
+      ],
+      "clues": [
+        8,
+        10,
+        11,
+        12,
+        19
+      ],
+      "reveals": [
+        1,
+        2,
+        3,
+        6,
+        9,
+        17,
+        18
+      ]
+    },
+    {
+      "flipped": [
+        1,
+        8,
+        10,
+        12,
+        18
+      ],
+      "clues": [
+        8,
+        10,
+        12,
+        18
+      ],
+      "reveals": [
+        2,
+        3,
+        9,
+        11,
+        17,
+        19
+      ]
+    },
+    {
+      "flipped": [
+        2,
+        10,
+        12,
+        18
+      ],
+      "clues": [
+        10,
+        12,
+        18
+      ],
+      "reveals": [
+        3,
+        9,
+        11,
+        17,
+        19
+      ]
+    },
+    {
+      "flipped": [
+        3,
+        8,
+        12,
+        14,
+        17,
+        18,
+        19
+      ],
+      "clues": [
+        3,
+        8,
+        12,
+        17,
+        18,
+        19
+      ],
+      "reveals": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "flipped": [
+        1,
+        3,
+        8,
+        14,
+        17,
+        18,
+        19
+      ],
+      "clues": [
+        1,
+        3,
+        8,
+        14,
+        17,
+        18,
+        19
+      ],
+      "reveals": [
+        0,
+        2,
+        4,
+        6,
+        9,
+        10,
+        11,
+        12,
+        16
+      ]
+    },
+    {
+      "flipped": [
+        0,
+        8,
+        17,
+        18,
+        19
+      ],
+      "clues": [
+        0,
+        8,
+        17,
+        18,
+        19
+      ],
+      "reveals": [
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        13
+      ]
+    },
+    {
+      "flipped": [
+        19
+      ],
+      "clues": [
+        19
+      ],
+      "reveals": [
+        6,
+        17
+      ]
+    },
+    {
+      "flipped": [
+        2
+      ],
+      "clues": [
+        2
+      ],
+      "reveals": [
+        7
+      ]
+    },
+    {
+      "flipped": [
+        6
+      ],
+      "clues": [
+        6
+      ],
+      "reveals": [
+        8,
+        16
+      ]
+    },
+    {
+      "flipped": [
+        18
+      ],
+      "clues": [
+        18
+      ],
+      "reveals": [
+        9
+      ]
+    },
+    {
+      "flipped": [
+        17
+      ],
+      "clues": [
+        17
+      ],
+      "reveals": [
+        10,
+        11
+      ]
+    },
+    {
+      "flipped": [
+        16
+      ],
+      "clues": [
+        16
+      ],
+      "reveals": [
+        11
+      ]
+    },
+    {
+      "flipped": [
+        8,
+        14,
+        16,
+        17,
+        18,
+        19
+      ],
+      "clues": [
+        8,
+        14,
+        17,
+        18,
+        19
+      ],
+      "reveals": [
+        6,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "flipped": [
+        1,
+        8,
+        14,
+        17,
+        18,
+        19
+      ],
+      "clues": [
+        1,
+        8,
+        14,
+        17,
+        19
+      ],
+      "reveals": [
+        2,
+        6,
+        9,
+        10,
+        11,
+        12,
+        16
+      ]
+    },
+    {
+      "flipped": [
+        0,
+        8,
+        17,
+        19
+      ],
+      "clues": [
+        0,
+        8,
+        17,
+        19
+      ],
+      "reveals": [
+        4,
+        6,
+        9,
+        10,
+        11,
+        13
+      ]
+    },
+    {
+      "flipped": [
+        7,
+        8,
+        11,
+        17,
+        18,
+        19
+      ],
+      "clues": [
+        7,
+        8,
+        11,
+        17,
+        18,
+        19
+      ],
+      "reveals": [
+        1,
+        2,
+        6,
+        9,
+        10,
+        14
+      ]
+    },
+    {
+      "flipped": [
+        1,
+        7,
+        8,
+        17,
+        19
+      ],
+      "clues": [
+        7,
+        8,
+        17,
+        19
+      ],
+      "reveals": [
+        2,
+        6,
+        10,
+        11,
+        14,
+        18
+      ]
+    },
+    {
+      "flipped": [
+        2,
+        7,
+        17,
+        19
+      ],
+      "clues": [
+        7,
+        17,
+        19
+      ],
+      "reveals": [
+        6,
+        10,
+        11,
+        14,
+        18
+      ]
+    },
+    {
+      "flipped": [
+        0,
+        8,
+        11,
+        12,
+        17,
+        18,
+        19
+      ],
+      "clues": [
+        0,
+        8,
+        11,
+        12,
+        17,
+        18,
+        19
+      ],
+      "reveals": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        9,
+        10,
+        13,
+        15
+      ]
+    },
+    {
+      "flipped": [
+        0,
+        1,
+        8,
+        12,
+        17,
+        18,
+        19
+      ],
+      "clues": [
+        0,
+        8,
+        12,
+        17,
+        18,
+        19
+      ],
+      "reveals": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        13,
+        15
+      ]
+    },
+    {
+      "flipped": [
+        9
+      ],
+      "clues": [
+        9
+      ],
+      "reveals": [
+        16
+      ]
+    },
+    {
+      "flipped": [
+        1,
+        18
+      ],
+      "clues": [
+        1,
+        18
+      ],
+      "reveals": [
+        9,
+        16,
+        17
+      ]
+    },
+    {
+      "flipped": [
+        10,
+        18
+      ],
+      "clues": [
+        10,
+        18
+      ],
+      "reveals": [
+        9,
+        11,
+        17,
+        19
+      ]
+    },
+    {
+      "flipped": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18
+      ],
+      "clues": [
+        14
+      ],
+      "reveals": [
+        0
+      ]
+    },
+    {
+      "flipped": [
+        2,
+        5,
+        6,
+        9,
+        10,
+        13,
+        14,
+        17,
+        18
+      ],
+      "clues": [
+        14
+      ],
+      "reveals": [
+        1
+      ]
+    },
+    {
+      "flipped": [
+        0,
+        1,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        18,
+        19
+      ],
+      "clues": [
+        14
+      ],
+      "reveals": [
+        2,
+        6,
+        10
+      ]
+    },
+    {
+      "flipped": [
+        2,
+        5,
+        11,
+        12
+      ],
+      "clues": [
+        12
+      ],
+      "reveals": [
+        3,
+        15,
+        19
+      ]
+    },
+    {
+      "flipped": [
+        0,
+        6,
+        8,
+        10
+      ],
+      "clues": [
+        8
+      ],
+      "reveals": [
+        4,
+        9
+      ]
+    },
+    {
+      "flipped": [
+        13,
+        18
+      ],
+      "clues": [
+        18
+      ],
+      "reveals": [
+        5,
+        9,
+        17
+      ]
+    },
+    {
+      "flipped": [
+        0,
+        2,
+        4,
+        6,
+        10,
+        12,
+        14,
+        16,
+        18
+      ],
+      "clues": [
+        14
+      ],
+      "reveals": [
+        8
+      ]
+    },
+    {
+      "flipped": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        14,
+        16,
+        18
+      ],
+      "clues": [
+        14
+      ],
+      "reveals": [
+        12
+      ]
+    },
+    {
+      "flipped": [
+        5,
+        17,
+        18
+      ],
+      "clues": [
+        18
+      ],
+      "reveals": [
+        9,
+        13
+      ]
+    },
+    {
+      "flipped": [
+        2,
+        6,
+        7,
+        10
+      ],
+      "clues": [
+        7
+      ],
+      "reveals": [
+        14,
+        18
+      ]
+    },
+    {
+      "flipped": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        18
+      ],
+      "clues": [
+        14
+      ],
+      "reveals": [
+        16
+      ]
+    }
+  ]
+}
