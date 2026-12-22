@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-28",
+    "id": "ee02abe64582",
+    "difficulty": "Medium",
+    "title": "Rotate the Board",
+    "width": 4,
+    "height": 5
+  },
+  {
     "date": "2026-12-27",
     "id": "8cde833c0c86",
     "difficulty": "Medium",
