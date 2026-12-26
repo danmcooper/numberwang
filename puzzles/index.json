@@ -1,5 +1,13 @@
 [
   {
+    "date": "2027-01-01",
+    "id": "bb1bdc1316d7",
+    "difficulty": "Medium",
+    "title": "The Difference of Two Cards",
+    "width": 4,
+    "height": 5
+  },
+  {
     "date": "2026-12-31",
     "id": "f8a51ad14893",
     "difficulty": "Medium",
